@@ -5,7 +5,7 @@
 LADDER is an LLM-powered gene set dual-annotation pipeline that names the biological process behind a gene set, validates that annotation against live PubMed literature, and reports a confidence score — with full transparency into supporting papers, journal quality, and any conflicting evidence found along the way.
 
 <p align="center">
-  <a href="https://ladder-app.streamlit.app/"><b>🔗 Try the live app</b></a>
+  <a href="https://ladder-gsea.streamlit.app/"><b>🔗 Try the live app</b></a>
   ·
   <a href="#installation">Run it locally</a>
   ·
